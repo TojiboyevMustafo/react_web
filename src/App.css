@@ -1,0 +1,39 @@
+.container {
+  padding: 50px;
+  font-family: sans-serif;
+}
+
+.main-btn {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.in-modal {
+  top: 20px;
+  right: 20px; 
+  width: 250px;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.alert-btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-right: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.close-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
